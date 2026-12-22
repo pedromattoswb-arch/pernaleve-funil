@@ -91,3 +91,4 @@ h1,h2,h3,.pt{font-family:'Fraunces',Georgia,serif;letter-spacing:-.01em;margin:0
 #toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:11px 16px;border-radius:30px;font-weight:700;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:120}#toast.on{opacity:1;transform:translate(-50%,0)}
 @media (min-width:700px){.wrap{padding-top:22px}}
 @media print{body{display:none}}
+.demo{background:#7FA58A;color:#fff;text-align:center;font-weight:800;font-size:13px;padding:7px 12px}

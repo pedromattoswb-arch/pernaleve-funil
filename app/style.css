@@ -78,7 +78,7 @@ h1,h2,h3,.pt{font-family:'Fraunces',Georgia,serif;letter-spacing:-.01em;margin:0
 .steps li:before{content:counter(s);position:absolute;left:12px;top:11px;width:26px;height:26px;border-radius:50%;background:var(--acc);color:#fff;font-weight:900;font-size:13px;display:flex;align-items:center;justify-content:center}
 .res{border-left:5px solid var(--acc2)}.res p{margin:6px 0 0;line-height:1.55;color:#4F4248}
 .scale{margin-bottom:16px}.scale b{display:block;margin-bottom:8px}.sc{display:grid;grid-template-columns:repeat(11,1fr);gap:3px}
-.sc button{height:38px;border-radius:9px;background:#F3ECE8;font-weight:800;font-size:13px;text-align:center}.sc button.on{background:hsl(var(--h),55%,45%);color:#fff}
+.sc button{height:38px;border-radius:9px;background:#F3ECE8;font-weight:800;font-size:13px;text-align:center}.sc button.on{background:var(--acc);color:#fff}
 .scl{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);margin-top:4px}
 .chart{width:100%;height:auto}.leg{display:flex;gap:14px;justify-content:center;font-size:13px;font-weight:700}.leg span:before{content:'';display:inline-block;width:12px;height:4px;border-radius:2px;background:var(--c);margin-right:6px;vertical-align:middle}
 .hist{display:flex;flex-direction:column;gap:6px;margin-top:10px}.hist div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-wrap:wrap;gap:4px 12px;font-size:14px}.hist small{width:100%;color:var(--mut)}
